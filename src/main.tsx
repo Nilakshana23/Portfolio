@@ -76,7 +76,7 @@ function Hero() {
   return <section id="home" className="hero" aria-labelledby="hero-title">
     <div className="hero-grid shell">
       <motion.div initial={{opacity:0,y:12}} animate={{opacity:1,y:0}} transition={{duration:.45}}>
-        <p className="eyebrow"><span/> University of Moratuwa · Sri Lanka</p>
+        <p className="eyebrow"><span/> Colombo · Sri Lanka</p>
         <h1 id="hero-title">Hi, I’m Nilakshana <em>Ledsumikanthan</em></h1>
         <p className="profession">Aspiring Software Engineer <span>·</span> Full-Stack Developer <span>·</span> IT Undergraduate</p>
         <TypingRole/>
